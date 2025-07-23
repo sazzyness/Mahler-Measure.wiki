@@ -38,6 +38,7 @@
 ### findshortrecipmultiples
 > While following the same theory as Algorithm 3 of Chapter 5.2, the method this code uses is slightly different. It is built on the idea of backtracking, where we start at the lowest branch and work backwards from there. This helps to use fewer nested loops, making the code faster.
 > Found [here](https://github.com/sazzyness/Mahler-Measure/blob/5d0e8e2fddf7c37acfd88092aef5c8abdeae87b0/findshortrecipmultiples)
+
 > The following is a visual example of the 'state' matrix in the code:
 
 <p align="center">
