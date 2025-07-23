@@ -8,29 +8,36 @@
 ### FindL6RecipPolys
 > An application of Algorithm 5 of Chapter 5.2 in SageMath.
 > This algorithm finds length 6 reciprocal polynomials which share an irreducible factor with a given polynomial p.
+> Found [here](https://github.com/sazzyness/Mahler-Measure/blob/5d0e8e2fddf7c37acfd88092aef5c8abdeae87b0/FindL6RecipPolys)
 
 ### FindL7RecipPolys
 > An application of Algorithm 3 of Chapter 5.2 - which is defined for generic length - adapted specifically for length 7 and applied in SageMath.
 > This algorithm finds length 7 reciprocal polynomials which share an irreducible factor with a given polynomial p.
+> Found [here](https://github.com/sazzyness/Mahler-Measure/blob/5d0e8e2fddf7c37acfd88092aef5c8abdeae87b0/FindL7RecipPolys)
 
 ### FindL8RecipPolys
 > An application of Algorithm 3 of Chapter 5.2 - which is defined for generic length - adapted specifically for length 8 and applied in SageMath.
 > This algorithm finds length 8 reciprocal polynomials which share an irreducible factor with a given polynomial p.
+> Found [here](https://github.com/sazzyness/Mahler-Measure/blob/5d0e8e2fddf7c37acfd88092aef5c8abdeae87b0/FindL8RecipPolys)
 
 ### FindL9RecipPolys
 > An application of Algorithm 3 of Chapter 5.2 - which is defined for generic length - adapted specifically for length 9 and applied in SageMath.
 > This algorithm finds length 9 reciprocal polynomials which share an irreducible factor with a given polynomial p.
+> Found [here](https://github.com/sazzyness/Mahler-Measure/blob/5d0e8e2fddf7c37acfd88092aef5c8abdeae87b0/FindL9RecipPolys)
 
 ### FindL10RecipPolys
 > An application of Algorithm 3 of Chapter 5.2 - which is defined for generic length - adapted specifically for length 10 and applied in SageMath.
 > This algorithm finds length 10 reciprocal polynomials which share an irreducible factor with a given polynomial p.
+> Found [here](https://github.com/sazzyness/Mahler-Measure/blob/5d0e8e2fddf7c37acfd88092aef5c8abdeae87b0/FindL10RecipPolys)
 
 ### FindShortRecipPolys
 > An application of Algorithm 3 of Chapter 5.2 in SageMath.
 > This code takes a polynomial and a desired length as inputs. It returns reciprocal multiples of the desired length which share an irreducible factor with the given polynomial.
+> Found [here](https://github.com/sazzyness/Mahler-Measure/blob/5d0e8e2fddf7c37acfd88092aef5c8abdeae87b0/FindShortRecipPolys)
 
 ### findshortrecipmultiples
 > While following the same theory as Algorithm 3 of Chapter 5.2, the method this code uses is slightly different. It is built on the idea of backtracking, where we start at the lowest branch and work backwards from there. This helps to use fewer nested loops, making the code faster.
+> Found [here](https://github.com/sazzyness/Mahler-Measure/blob/5d0e8e2fddf7c37acfd88092aef5c8abdeae87b0/findshortrecipmultiples)
 > The following is a visual example of the 'state' matrix in the code:
 
 <p align="center">
