@@ -1,6 +1,6 @@
 
 
-* FindL5RecipPolys
+#* FindL5RecipPolys
 > An application of Algorithm 2 of Chapter 5.2 in SageMath.
 > This algorithm finds length 5 reciprocal polynomials which share an irreducible factor with a given polynomial p.
 
