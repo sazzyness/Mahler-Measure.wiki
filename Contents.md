@@ -30,3 +30,5 @@
 
 ### findshortrecipmultiples
 > While following the same theory as Algorithm 3 of Chapter 5.2, the method this code uses is slightly different. It is built on the idea of backtracking, where we start at the lowest branch and work backwards from there. This helps to use fewer nested loops, making the code faster.
+
+<img width="1108" height="914" alt="Screenshot 2025-07-23 135220" src="https://github.com/user-attachments/assets/7b0dc9f3-0de2-4b19-ba80-3d70ba3b64f6" />
