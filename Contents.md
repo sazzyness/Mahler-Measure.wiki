@@ -32,6 +32,8 @@
 > While following the same theory as Algorithm 3 of Chapter 5.2, the method this code uses is slightly different. It is built on the idea of backtracking, where we start at the lowest branch and work backwards from there. This helps to use fewer nested loops, making the code faster.
 > The following is a visual example of the 'state' matrix in the code:
 
+<p align="center">
 <img width="554" height="457" alt="Screenshot 2025-07-23 135220" src="https://github.com/user-attachments/assets/7b0dc9f3-0de2-4b19-ba80-3d70ba3b64f6" />
+</p>
 
 > For a desired length L, we have floor(L/2) 'i' in consideration. For example, for lengths 6 and 7, we have 3 'i', i.e., d1, d2, d3, e1, e2, and e3. 
