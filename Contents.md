@@ -1,14 +1,14 @@
 
 
-# FindL5RecipPolys
+### FindL5RecipPolys
 > An application of Algorithm 2 of Chapter 5.2 in SageMath.
 > This algorithm finds length 5 reciprocal polynomials which share an irreducible factor with a given polynomial p.
 
-* FindL6RecipPolys
+### FindL6RecipPolys
 > An application of Algorithm 5 of Chapter 5.2 in SageMath.
 > This algorithm finds length 6 reciprocal polynomials which share an irreducible factor with a given polynomial p.
 
-* FindL7RecipPolys
+### FindL7RecipPolys
 > An application of Algorithm 3 of Chapter 5.2 - which is defined for generic length - adapted specifically for length 7 and applied in SageMath.
 > This algorithm finds length 7 reciprocal polynomials which share an irreducible factor with a given polynomial p.
 
