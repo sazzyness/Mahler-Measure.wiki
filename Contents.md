@@ -37,3 +37,4 @@
 </p>
 
 > For a desired length L, we have floor(L/2) 'i' in consideration. For example, for lengths 6 and 7, we have 3 'i', i.e., d1, d2, d3, e1, e2, and e3. 
+> The 'state' matrix is a 2i x 2 matrix. The rows alternate between d_i and e_i, where, for i>1, d_i ranges between 0 and a maximum value, determined using the theory in Chapter 4.2 and e_i is always either -1 or 1. The first column is the current d_i's and e_i's under consideration, while the second column is their maximum values.
