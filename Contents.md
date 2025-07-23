@@ -1,4 +1,4 @@
-# Contents
+
 
 * FindL5RecipPolys
 > An application of Algorithm 2 of Chapter 5.2 in SageMath.
