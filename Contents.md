@@ -3,6 +3,7 @@
 ### FindL5RecipPolys
 > An application of Algorithm 2 of Chapter 5.2 in SageMath.
 > This algorithm finds length 5 reciprocal polynomials which share an irreducible factor with a given polynomial p.
+> Found [here](https://github.com/sazzyness/Mahler-Measure/blob/5d0e8e2fddf7c37acfd88092aef5c8abdeae87b0/FindL5RecipPolys)
 
 ### FindL6RecipPolys
 > An application of Algorithm 5 of Chapter 5.2 in SageMath.
